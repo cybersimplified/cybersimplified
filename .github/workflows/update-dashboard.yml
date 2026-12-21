@@ -1,0 +1,42 @@
+name: Update live dashboards
+
+on:
+  schedule:
+    # Every 6 hours (GitHub schedules run in UTC)
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh dashboard sections
+        run: python3 scripts/update_dashboard.py
+
+      - name: Commit changes
+        run: |
+          if [ -n "$(git status --porcelain -- README.md data/dashboard-state.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md data/dashboard-state.json
+            git commit -m "chore: refresh live dashboards"
+            git push
+          else
+            echo "No dashboard changes."
+          fi

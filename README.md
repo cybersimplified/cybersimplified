@@ -1,0 +1,169 @@
+# NullNoob
+
+**AI Cybersecurity · OT/ICS Security · Systems Builder**
+
+Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance Simplified](https://getfinancesimplified.com)**. I build practical, plain-language security and market-intelligence platforms, automation for IT and operational technology teams, and AI-agent tooling (REST APIs, MCP servers and structured datasets) on top of official public data.
+
+[![Cyber Simplified](https://img.shields.io/badge/Cyber%20Simplified-getcybersimplified.com-0b7285?style=flat-square)](https://getcybersimplified.com)
+[![Finance Simplified](https://img.shields.io/badge/Finance%20Simplified-getfinancesimplified.com-1c7ed6?style=flat-square)](https://getfinancesimplified.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nathanpbarnes-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathanpbarnes/)
+[![X](https://img.shields.io/badge/X-@nullnoob-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/nullnoob)
+[![YouTube](https://img.shields.io/badge/YouTube-@nullnoob-ff0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@nullnoob)
+
+---
+
+## Focus areas
+
+| Area | What I work on |
+|---|---|
+| **AI cybersecurity** | AI-agent-ready security data: MCP servers, OpenAPI-described REST APIs, machine-readable datasets and agent discovery files. |
+| **OT / ICS security** | CISA ICS advisories, OT exposure signals, and [IT / OT security consulting](https://getcybersimplified.com/services/) for industrial environments. |
+| **Detection engineering** | Threat hunting queries across Sigma, KQL, Splunk SPL and YARA, mapped to MITRE ATT&CK. |
+| **Threat intelligence** | CISA KEV, EPSS/CVSS scoring, emerging threats, crypto threat signals and notable attacks. |
+| **Market intelligence** | Congress STOCK Act trades, SEC Form 4 insider trades, 13F holdings, lobbying and federal contracts. |
+| **Security education** | Hands-on labs, certification study material and walkthroughs (roadmap below). |
+
+---
+
+## Live Cyber Simplified Dashboard
+
+<!-- CYBER-DASHBOARD:START -->
+_Last refreshed Dec 21, 2026 9:30 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+
+#### Threat intel highlights
+
+<!-- PART:cyber-threat-intel:START -->
+**CISA Known Exploited Vulnerabilities:** 1,861 catalog entries (catalog version 2026.12.18).
+
+| Added to KEV | CVE | Vendor / product | Vulnerability | Ransomware use |
+|---|---|---|---|---|
+| 2026-12-18 | [CVE-2026-155117](https://getcybersimplified.com/cve/CVE-2026-155117/) | Mitel / MiCollab | Mitel MiCollab Untrusted Search Path Vulnerability | Unknown |
+| 2026-12-18 | [CVE-2026-155112](https://getcybersimplified.com/cve/CVE-2026-155112/) | Mitel / MiCollab | Mitel MiCollab OS Command Injection Vulnerability | Unknown |
+| 2026-12-18 | [CVE-2026-155111](https://getcybersimplified.com/cve/CVE-2026-155111/) | Mitel / MiCollab | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerabil… | Unknown |
+| 2026-12-18 | [CVE-2026-152079](https://getcybersimplified.com/cve/CVE-2026-152079/) | Acronis / Acronis Backup | Acronis Backup OS Command Injection Vulnerability | Unknown |
+| 2026-12-18 | [CVE-2026-152070](https://getcybersimplified.com/cve/CVE-2026-152070/) | Acronis / Acronis Backup | Acronis Backup Improper Authorization Vulnerability | Unknown |
+
+**Latest CISA ICS / OT advisories:**
+
+- 2026-12-17 - [ICSA-26-351-09 - Tycon Systems TPDIN-SC48-20](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09) (CVSS 10.0)
+- 2026-12-17 - [ICSA-26-351-08 - Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08) (CVSS 8.8)
+- 2026-12-17 - [ICSA-26-351-07 - Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07) (CVSS 9.8)
+
+More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/kev/) - [Datasets](https://getcybersimplified.com/datasets/)
+<!-- PART:cyber-threat-intel:END -->
+
+#### Live service status
+
+<!-- PART:cyber-status:START -->
+| Service | Status | HTTP | Response |
+|---|---|---|---|
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 161 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 115 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 304 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 161 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 117 ms |
+
+**5/5** checked endpoints healthy - probed Dec 21, 2026 9:30 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+<!-- PART:cyber-status:END -->
+
+#### Recent Cyber Simplified updates
+
+<!-- PART:cyber-changelog:START -->
+- **2026-12-21** - Wave 17: 4-Tab Homepage, 4-Column Footer, Standing Copy Update, Live Trending, SVG Grade Badges, ASN Pages & Dynamic OG Cards
+- **2026-12-21** - Wave 14: Agent/MCP Discovery Cards, x402 Base Mainnet Attribution & Ledger, Bulk IOC Triage, Pre-KEV Radar & Signal Moats
+- **2026-12-21** - Wave 13 (CS-80): Programmatic SEO Engine, /vs/ Comparisons, 219 Vendor Grades & Hubs
+- **2026-12-21** - Wave 12 (CS-79): Onboarding, Activation, Retention & Quota Alerts
+- **2026-12-21** - Wave 11 (CS-78): Mobile UX Polish, PWA Service Worker / Push & /digest Weekly Cyber Briefing Hub (PT)
+- **2026-12-21** - Official MCP Registry Publish & mcptry Score Polish (PT)
+
+Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
+<!-- PART:cyber-changelog:END -->
+<!-- CYBER-DASHBOARD:END -->
+
+---
+
+## Live Finance Simplified Dashboard
+
+<!-- FINANCE-DASHBOARD:START -->
+_Last refreshed Dec 21, 2026 9:30 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+
+Site reachable (HTTP 200, 275 ms) - checked Dec 21, 2026 9:30 AM PT
+
+#### Latest Congress and insider filings
+
+<!-- PART:finance-filings:START -->
+**Latest Congress STOCK Act disclosures**
+
+| Published | Filing |
+|---|---|
+| 2026-12-17 | [Thomas H. Kean, Jr. bought TLN](https://getfinancesimplified.com/congress/h20038047-7) |
+| 2026-12-17 | [Thomas H. Kean, Jr. sold SYK](https://getfinancesimplified.com/congress/h20038047-6) |
+| 2026-12-17 | [Thomas H. Kean, Jr. sold NVT](https://getfinancesimplified.com/congress/h20038047-5) |
+| 2026-12-17 | [Thomas H. Kean, Jr. bought MTZ](https://getfinancesimplified.com/congress/h20038047-4) |
+| 2026-12-17 | [Thomas H. Kean, Jr. sold FIS](https://getfinancesimplified.com/congress/h20038047-3) |
+
+**Latest corporate insider open-market buys (SEC Form 4)**
+
+| Published | Filing |
+|---|---|
+| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 1,961,061 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 740,290 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-16, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 377,258 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-17, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 288,396 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-17, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 274,376 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+
+More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml) - [Insider buys feed](https://getfinancesimplified.com/feeds/insider-buys.xml)
+<!-- PART:finance-filings:END -->
+
+#### Dataset and platform scale
+
+<!-- PART:finance-scale:START -->
+| Measure | Count |
+|---|---|
+| Documented public REST API endpoints (under /api/v1/) | 37 |
+| Read-only MCP tools for AI agents | 15 |
+| Public RSS filing feeds | 3 |
+
+Coverage: Congress STOCK Act trades (House and Senate), SEC Form 4 insider trades, 13F fund holdings, lobbying and federal contracts, from official US sources.
+
+Details: [Finance Simplified for AI agents (llms.txt)](https://getfinancesimplified.com/llms.txt) - [API docs](https://getfinancesimplified.com/api-docs)
+<!-- PART:finance-scale:END -->
+
+#### Recent Finance Simplified updates
+
+<!-- PART:finance-changelog:START -->
+- **2026-12-21** - Agent discovery, MCP install hub, and filing signal scores
+- **2026-12-21** - Research tools, comparison hubs, and filing share cards
+- **2026-12-21** - Starter watchlists, catch-up strips, and account save offers
+- **2026-12-21** - Alerts preview, fresher 13F confluence, and mobile filing cards
+- **2026-12-21** - Faster first visit, pricing comparisons, and checkout redirects
+- **2026-12-21** - Team and Advisor desk license
+
+Full history: [Finance Simplified changelog](https://getfinancesimplified.com/changelog)
+<!-- PART:finance-changelog:END -->
+<!-- FINANCE-DASHBOARD:END -->
+
+---
+
+## Public repositories and roadmap
+
+| Repository | What it contains | Status |
+|---|---|---|
+| [threat-hunting-queries](https://github.com/cybersimplified/threat-hunting-queries) | Defensive Sigma, KQL, Splunk SPL and YARA detection rules mapped to MITRE ATT&CK, the public companion to Cyber Simplified's hunting query library. | Available |
+| [it-security-toolkit](https://github.com/cybersimplified/it-security-toolkit) | Read-only scripts progressing from help desk diagnostics to sysadmin checks, security hardening audits and threat hunting triage. | Available |
+| [compliance-frameworks-toolkit](https://github.com/cybersimplified/compliance-frameworks-toolkit) | NIST publication catalog with an update checker, plus original readiness checklists, a scoping questionnaire and a project roadmap template for NIST CSF 2.0, OT/ICS, PCI DSS, HIPAA, SOC 2, CCPA and GDPR. | Available |
+| Certification labs and walkthroughs | Hands-on labs that pair with certification exam prep, with TryHackMe, Hack The Box and VulnHub walkthroughs on [YouTube](https://www.youtube.com/@nullnoob) and companion articles. | Planned |
+
+---
+
+## How the live dashboards stay current
+
+The dashboard sections above are refreshed every 6 hours by the [Update live dashboards](.github/workflows/update-dashboard.yml) GitHub Actions workflow, which runs [`scripts/update_dashboard.py`](scripts/update_dashboard.py) (Python standard library only). It reads public endpoints on both sites and rewrites only the content between the dashboard markers. If a site is briefly unreachable, the last good data stays in place. All times are Pacific Time (PT).
+
+## Connect
+
+- Cyber Simplified: https://getcybersimplified.com · IT / OT Security Consulting: https://getcybersimplified.com/services/
+- Finance Simplified: https://getfinancesimplified.com
+- LinkedIn: https://www.linkedin.com/in/nathanpbarnes/
+- X: https://x.com/nullnoob
+- YouTube: https://www.youtube.com/@nullnoob
