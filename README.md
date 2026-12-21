@@ -152,6 +152,7 @@ Full history: [Finance Simplified changelog](https://getfinancesimplified.com/ch
 | [threat-hunting-queries](https://github.com/cybersimplified/threat-hunting-queries) | Defensive Sigma, KQL, Splunk SPL and YARA detection rules mapped to MITRE ATT&CK, the public companion to Cyber Simplified's hunting query library. | Available |
 | [it-security-toolkit](https://github.com/cybersimplified/it-security-toolkit) | Read-only scripts progressing from help desk diagnostics to sysadmin checks, security hardening audits and threat hunting triage. | Available |
 | [compliance-frameworks-toolkit](https://github.com/cybersimplified/compliance-frameworks-toolkit) | NIST publication catalog with an update checker, plus original readiness checklists, a scoping questionnaire and a project roadmap template for NIST CSF 2.0, OT/ICS, PCI DSS, HIPAA, SOC 2, CCPA and GDPR. | Available |
+| [financesimplified](https://github.com/cybersimplified/financesimplified) | Open-source Python backtesting and out-of-sample validation toolkit plus TradingView Pine Script v5 educational strategy templates. | Available |
 | Certification labs and walkthroughs | Hands-on labs that pair with certification exam prep, with TryHackMe, Hack The Box and VulnHub walkthroughs on [YouTube](https://www.youtube.com/@nullnoob) and companion articles. | Planned |
 
 ---
@@ -167,3 +168,13 @@ The dashboard sections above are refreshed every 6 hours by the [Update live das
 - LinkedIn: https://www.linkedin.com/in/nathanpbarnes/
 - X: https://x.com/nullnoob
 - YouTube: https://www.youtube.com/@nullnoob
+
+## Support & Tips
+
+If these open-source tools and live dashboards are useful to you, you can support the work:
+
+- GitHub Sponsors: https://github.com/sponsors/cybersimplified
+- Buy Me a Coffee: https://buymeacoffee.com/nullnoob
+- Base / ETH crypto tips: `0x2F302eF0f38771854b1519b580d50a0437775809` (`npbar.cb.id`) — please double-check the network before sending (intended for **Base**).
+
+Thank you for the support!
