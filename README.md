@@ -174,7 +174,7 @@ The dashboard sections above are refreshed every 6 hours by the [Update live das
 Enjoying this open-source work? Your support helps keep it growing. Thank you!
 
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_on_GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/cybersimplified)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/nullnoob)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/cybersimplified)
 [![Base / ETH Tips](https://img.shields.io/badge/Base_%2F_ETH_Tips-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)](https://basescan.org/address/0x2F302eF0f38771854b1519b580d50a0437775809)
 
 Base / ETH (USDC / ETH): `0x2F302eF0f38771854b1519b580d50a0437775809` (`npbar.cb.id`) — double-check the network (Base) before sending.
