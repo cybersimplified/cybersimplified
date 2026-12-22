@@ -28,7 +28,7 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 22, 2026 5:55 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 22, 2026 3:00 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -57,24 +57,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 331 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 134 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 543 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 317 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 370 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 296 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 128 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 573 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 382 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 312 ms |
 
-**5/5** checked endpoints healthy - probed Dec 22, 2026 5:55 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 22, 2026 3:00 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-21** - CS-95: Phase 1 audit upgrades
 - **2026-12-21** - CS-93: mobile homepage hero / map dock overlap
 - **2026-12-21** - CS-92: consulting label sweep to "IT & OT Security Consulting"
 - **2026-12-21** - CS-91: Live map tab counts, dedicated Live Map without hero overlay, KEV strip hardening, collapsible sidebar
 - **2026-12-21** - Wave 17: 4-Tab Homepage, 4-Column Footer, Standing Copy Update, Live Trending, SVG Grade Badges, ASN Pages & Dynamic OG Cards
 - **2026-12-21** - Wave 14: Agent/MCP Discovery Cards, x402 Base Mainnet Attribution & Ledger, Bulk IOC Triage, Pre-KEV Radar & Signal Moats
-- **2026-12-21** - Wave 13 (CS-80): Programmatic SEO Engine, /vs/ Comparisons, 219 Vendor Grades & Hubs
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -85,9 +85,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 22, 2026 5:55 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 22, 2026 3:00 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 9,747 ms) - checked Dec 22, 2026 5:55 AM PT
+Site reachable (HTTP 200, 5,409 ms) - checked Dec 22, 2026 3:00 PM PT
 
 #### Latest Congress and insider filings
 
