@@ -28,7 +28,7 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 21, 2026 9:30 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 21, 2026 4:29 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -57,24 +57,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 161 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 115 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 304 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 161 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 117 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 65 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 58 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 407 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 97 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 244 ms |
 
-**5/5** checked endpoints healthy - probed Dec 21, 2026 9:30 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 21, 2026 4:29 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-21** - CS-92: consulting label sweep to "IT & OT Security Consulting"
+- **2026-12-21** - CS-91: Live map tab counts, dedicated Live Map without hero overlay, KEV strip hardening, collapsible sidebar
 - **2026-12-21** - Wave 17: 4-Tab Homepage, 4-Column Footer, Standing Copy Update, Live Trending, SVG Grade Badges, ASN Pages & Dynamic OG Cards
 - **2026-12-21** - Wave 14: Agent/MCP Discovery Cards, x402 Base Mainnet Attribution & Ledger, Bulk IOC Triage, Pre-KEV Radar & Signal Moats
 - **2026-12-21** - Wave 13 (CS-80): Programmatic SEO Engine, /vs/ Comparisons, 219 Vendor Grades & Hubs
 - **2026-12-21** - Wave 12 (CS-79): Onboarding, Activation, Retention & Quota Alerts
-- **2026-12-21** - Wave 11 (CS-78): Mobile UX Polish, PWA Service Worker / Push & /digest Weekly Cyber Briefing Hub (PT)
-- **2026-12-21** - Official MCP Registry Publish & mcptry Score Polish (PT)
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -85,9 +85,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 21, 2026 9:30 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 21, 2026 4:29 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 275 ms) - checked Dec 21, 2026 9:30 AM PT
+Site reachable (HTTP 200, 320 ms) - checked Dec 21, 2026 4:29 PM PT
 
 #### Latest Congress and insider filings
 
@@ -132,12 +132,12 @@ Details: [Finance Simplified for AI agents (llms.txt)](https://getfinancesimplif
 #### Recent Finance Simplified updates
 
 <!-- PART:finance-changelog:START -->
+- **2026-12-21** - Accuracy scorecard, press kit, and public trust pages
+- **2026-12-21** - API top-up packs, webhook hub, and a keyed playground
+- **2026-12-21** - Homepage narrative, what-if simulator, and daily briefs
 - **2026-12-21** - Agent discovery, MCP install hub, and filing signal scores
 - **2026-12-21** - Research tools, comparison hubs, and filing share cards
 - **2026-12-21** - Starter watchlists, catch-up strips, and account save offers
-- **2026-12-21** - Alerts preview, fresher 13F confluence, and mobile filing cards
-- **2026-12-21** - Faster first visit, pricing comparisons, and checkout redirects
-- **2026-12-21** - Team and Advisor desk license
 
 Full history: [Finance Simplified changelog](https://getfinancesimplified.com/changelog)
 <!-- PART:finance-changelog:END -->
