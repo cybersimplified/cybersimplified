@@ -28,7 +28,7 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 21, 2026 4:29 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 22, 2026 5:55 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -57,24 +57,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 65 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 58 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 407 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 97 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 244 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 331 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 134 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 543 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 317 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 370 ms |
 
-**5/5** checked endpoints healthy - probed Dec 21, 2026 4:29 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 22, 2026 5:55 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-21** - CS-93: mobile homepage hero / map dock overlap
 - **2026-12-21** - CS-92: consulting label sweep to "IT & OT Security Consulting"
 - **2026-12-21** - CS-91: Live map tab counts, dedicated Live Map without hero overlay, KEV strip hardening, collapsible sidebar
 - **2026-12-21** - Wave 17: 4-Tab Homepage, 4-Column Footer, Standing Copy Update, Live Trending, SVG Grade Badges, ASN Pages & Dynamic OG Cards
 - **2026-12-21** - Wave 14: Agent/MCP Discovery Cards, x402 Base Mainnet Attribution & Ledger, Bulk IOC Triage, Pre-KEV Radar & Signal Moats
 - **2026-12-21** - Wave 13 (CS-80): Programmatic SEO Engine, /vs/ Comparisons, 219 Vendor Grades & Hubs
-- **2026-12-21** - Wave 12 (CS-79): Onboarding, Activation, Retention & Quota Alerts
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -85,9 +85,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 21, 2026 4:29 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 22, 2026 5:55 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 320 ms) - checked Dec 21, 2026 4:29 PM PT
+Site reachable (HTTP 200, 9,747 ms) - checked Dec 22, 2026 5:55 AM PT
 
 #### Latest Congress and insider filings
 
@@ -96,11 +96,11 @@ Site reachable (HTTP 200, 320 ms) - checked Dec 21, 2026 4:29 PM PT
 
 | Published | Filing |
 |---|---|
-| 2026-12-17 | [Thomas H. Kean, Jr. bought TLN](https://getfinancesimplified.com/congress/h20038047-7) |
-| 2026-12-17 | [Thomas H. Kean, Jr. sold SYK](https://getfinancesimplified.com/congress/h20038047-6) |
-| 2026-12-17 | [Thomas H. Kean, Jr. sold NVT](https://getfinancesimplified.com/congress/h20038047-5) |
-| 2026-12-17 | [Thomas H. Kean, Jr. bought MTZ](https://getfinancesimplified.com/congress/h20038047-4) |
-| 2026-12-17 | [Thomas H. Kean, Jr. sold FIS](https://getfinancesimplified.com/congress/h20038047-3) |
+| 2026-12-18 | [Dan Newhouse bought ADSK](https://getfinancesimplified.com/congress/h20038037-9) |
+| 2026-12-18 | [Dan Newhouse bought AMAT](https://getfinancesimplified.com/congress/h20038037-8) |
+| 2026-12-18 | [Dan Newhouse sold AAPL](https://getfinancesimplified.com/congress/h20038037-7) |
+| 2026-12-18 | [Dan Newhouse bought AXP](https://getfinancesimplified.com/congress/h20038037-6) |
+| 2026-12-18 | [Dan Newhouse bought AEE](https://getfinancesimplified.com/congress/h20038037-5) |
 
 **Latest corporate insider open-market buys (SEC Form 4)**
 
