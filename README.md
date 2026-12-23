@@ -28,20 +28,20 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 22, 2026 9:54 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 23, 2026 5:40 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
 <!-- PART:cyber-threat-intel:START -->
-**CISA Known Exploited Vulnerabilities:** 1,861 catalog entries (catalog version 2026.12.18).
+**CISA Known Exploited Vulnerabilities:** 1,863 catalog entries (catalog version 2026.12.22).
 
 | Added to KEV | CVE | Vendor / product | Vulnerability | Ransomware use |
 |---|---|---|---|---|
+| 2026-12-22 | [CVE-2026-145459](https://getcybersimplified.com/cve/CVE-2026-145459/) | Apple / iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerability | Unknown |
+| 2026-12-22 | [CVE-2026-138442](https://getcybersimplified.com/cve/CVE-2026-138442/) | ServiceNow / ServiceNow AI Platform | ServiceNow AI Platform Unsafe Reflection Vulnerability | Unknown |
 | 2026-12-18 | [CVE-2026-155117](https://getcybersimplified.com/cve/CVE-2026-155117/) | Mitel / MiCollab | Mitel MiCollab Untrusted Search Path Vulnerability | Unknown |
 | 2026-12-18 | [CVE-2026-155112](https://getcybersimplified.com/cve/CVE-2026-155112/) | Mitel / MiCollab | Mitel MiCollab OS Command Injection Vulnerability | Unknown |
 | 2026-12-18 | [CVE-2026-155111](https://getcybersimplified.com/cve/CVE-2026-155111/) | Mitel / MiCollab | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerabil… | Unknown |
-| 2026-12-18 | [CVE-2026-152079](https://getcybersimplified.com/cve/CVE-2026-152079/) | Acronis / Acronis Backup | Acronis Backup OS Command Injection Vulnerability | Unknown |
-| 2026-12-18 | [CVE-2026-152070](https://getcybersimplified.com/cve/CVE-2026-152070/) | Acronis / Acronis Backup | Acronis Backup Improper Authorization Vulnerability | Unknown |
 
 **Latest CISA ICS / OT advisories:**
 
@@ -57,13 +57,13 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 268 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 122 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 237 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 86 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 257 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 151 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 159 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 225 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 152 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 72 ms |
 
-**5/5** checked endpoints healthy - probed Dec 22, 2026 9:54 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 23, 2026 5:40 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
@@ -85,9 +85,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 22, 2026 9:54 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 23, 2026 5:40 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 2,626 ms) - checked Dec 22, 2026 9:54 PM PT
+Site reachable (HTTP 200, 288 ms) - checked Dec 23, 2026 5:40 AM PT
 
 #### Latest Congress and insider filings
 
@@ -96,21 +96,21 @@ Site reachable (HTTP 200, 2,626 ms) - checked Dec 22, 2026 9:54 PM PT
 
 | Published | Filing |
 |---|---|
-| 2026-12-18 | [Dan Newhouse bought ADSK](https://getfinancesimplified.com/congress/h20038037-9) |
-| 2026-12-18 | [Dan Newhouse bought AMAT](https://getfinancesimplified.com/congress/h20038037-8) |
-| 2026-12-18 | [Dan Newhouse sold AAPL](https://getfinancesimplified.com/congress/h20038037-7) |
-| 2026-12-18 | [Dan Newhouse bought AXP](https://getfinancesimplified.com/congress/h20038037-6) |
-| 2026-12-18 | [Dan Newhouse bought AEE](https://getfinancesimplified.com/congress/h20038037-5) |
+| 2026-12-22 | [John Boozman bought HYBB](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-9) |
+| 2026-12-22 | [John Boozman bought GEM](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-8) |
+| 2026-12-22 | [John Boozman bought JMBS](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-7) |
+| 2026-12-22 | [John Boozman bought GIGB](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-6) |
+| 2026-12-22 | [John Boozman bought RNWGX](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-5) |
 
 **Latest corporate insider open-market buys (SEC Form 4)**
 
 | Published | Filing |
 |---|---|
+| 2026-12-23 | [VP Hsu Kuo-chin bought 300 shares of TSM (Taiwan Semiconductor Manufacturing Co Ltd) on 2026-12-21, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-23 | [VP Yuan Lipen bought 1,000 shares of TSM (Taiwan Semiconductor Manufacturing Co Ltd) on 2026-12-22, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 1,961,061 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 740,290 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-16, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 377,258 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-17, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
-| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 288,396 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-17, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
-| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 274,376 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 
 More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml) - [Insider buys feed](https://getfinancesimplified.com/feeds/insider-buys.xml)
 <!-- PART:finance-filings:END -->
