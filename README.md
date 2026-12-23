@@ -1,3 +1,17 @@
+<p align="center">
+  <a href="https://getcybersimplified.com">
+    <img src="./dashboard.svg" alt="NullNoob live dashboard: latest CISA Known Exploited Vulnerabilities, Crypto Fear and Greed Index, equity mood from the Cboe VIX via FRED, and the Finance, Cyber and Crypto Simplified platforms with 59 live MCP tools" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://getcybersimplified.com"><b>Cyber Simplified</b></a> ·
+  <a href="https://getfinancesimplified.com"><b>Finance Simplified</b></a> ·
+  <a href="https://getcryptosimplified.com"><b>Crypto Simplified</b></a> ·
+  <a href="https://getcybersimplified.com/consulting/"><b>IT &amp; OT Security Consulting</b></a> ·
+  <a href="https://x.com/nullnoob"><b>@nullnoob on X</b></a>
+</p>
+
 # NullNoob
 
 **AI Cybersecurity · OT/ICS Security · Systems Builder**
@@ -121,7 +135,7 @@ More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml
 | Measure | Count |
 |---|---|
 | Documented public REST API endpoints (under /api/v1/) | 37 |
-| Read-only MCP tools for AI agents | 15 |
+| Read-only MCP tools for AI agents | 23 |
 | Public RSS filing feeds | 3 |
 
 Coverage: Congress STOCK Act trades (House and Senate), SEC Form 4 insider trades, 13F fund holdings, lobbying and federal contracts, from official US sources.

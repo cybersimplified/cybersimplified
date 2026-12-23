@@ -1,0 +1,49 @@
+name: Update profile dashboard
+
+on:
+  schedule:
+    # Every 6 hours (GitHub schedules run in UTC).
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate dashboard.svg (Python standard library only)
+        run: python3 scripts/generate_dashboard.py
+
+      - name: Validate SVG is well-formed XML
+        run: python3 -c "import xml.dom.minidom as m; m.parse('dashboard.svg'); print('dashboard.svg is well-formed XML')"
+
+      - name: Commit dashboard.svg if it changed
+        run: |
+          if [ -n "$(git status --porcelain -- dashboard.svg)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add dashboard.svg
+            git commit -m "chore: refresh profile dashboard"
+            # Normal fast-forward push only. Never force-push.
+            # If branch protection on main is later tightened to require pull requests,
+            # replace the push below with a PR step (for example peter-evans/create-pull-request,
+            # vetted and pinned to a commit SHA) and allow GitHub Actions to create PRs.
+            git push origin HEAD:main
+          else
+            echo "No dashboard changes."
+          fi
