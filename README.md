@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://getcybersimplified.com">
-    <img src="./dashboard.svg" alt="NullNoob live dashboard: latest CISA Known Exploited Vulnerabilities, Crypto Fear and Greed Index, equity mood from the Cboe VIX via FRED, and the Finance, Cyber and Crypto Simplified platforms with 59 live MCP tools" width="100%">
-  </a>
-</p>
+<p align="center"><a href="https://github.com/cybersimplified"><img align="top" src="./assets/profile-hero.svg" width="100%" alt="@nullnoob: Cyber, Finance and Crypto Simplified. Galaxy sky over a night city skyline, live data refreshed every 6 hours"></a><br><a href="https://getcybersimplified.com"><img align="top" src="./assets/panel-cyber.svg" width="33.3333%" alt="Cyber Simplified: latest CISA Known Exploited Vulnerabilities, catalog version, entry count and 18 live MCP tools"></a><a href="https://getfinancesimplified.com"><img align="top" src="./assets/panel-finance.svg" width="33.3333%" alt="Finance Simplified: latest SEC Form 4 insider buys, equity mood from the Cboe VIX via FRED, and 23 live MCP tools"></a><a href="https://getcryptosimplified.com"><img align="top" src="./assets/panel-crypto.svg" width="33.3333%" alt="Crypto Simplified: Crypto Fear and Greed Index from Alternative.me, BTC and ETH spot prices from Coinbase, and 18 live MCP tools"></a><br><a href="https://getcybersimplified.com/consulting/"><img align="top" src="./assets/panel-footer.svg" width="100%" alt="The Simplified trilogy: Cyber, Finance and Crypto Simplified with 59 live MCP tools, and IT and OT Security Consulting"></a></p>
 
 <p align="center">
   <a href="https://getcybersimplified.com"><b>Cyber Simplified</b></a> ·
@@ -16,7 +12,7 @@
 
 **AI Cybersecurity · OT/ICS Security · Systems Builder**
 
-Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance Simplified](https://getfinancesimplified.com)**. I build practical, plain language security and market-intelligence platforms, automation for IT and operational technology teams, and AI-agent tooling (REST APIs, MCP servers and structured datasets) on top of official public data.
+Founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Simplified](https://getfinancesimplified.com)** and **[Crypto Simplified](https://getcryptosimplified.com)**. I build practical, plain language security and market-intelligence platforms, automation for IT and operational technology teams, and AI-agent tooling (REST APIs, MCP servers and structured datasets) on top of official public data.
 
 [![Cyber Simplified](https://img.shields.io/badge/Cyber%20Simplified-getcybersimplified.com-0b7285?style=flat-square)](https://getcybersimplified.com)
 [![Finance Simplified](https://img.shields.io/badge/Finance%20Simplified-getfinancesimplified.com-1c7ed6?style=flat-square)](https://getfinancesimplified.com)
@@ -173,12 +169,15 @@ Full history: [Finance Simplified changelog](https://getfinancesimplified.com/ch
 
 ## How the live dashboards stay current
 
-The dashboard sections above are refreshed every 6 hours by the [Update live dashboards](.github/workflows/update-dashboard.yml) GitHub Actions workflow, which runs [`scripts/update_dashboard.py`](scripts/update_dashboard.py) (Python standard library only). It reads public endpoints on both sites and rewrites only the content between the dashboard markers. If a site is briefly unreachable, the last good data stays in place. All times are Pacific Time (PT).
+The animated galaxy and city dashboard at the top is refreshed every 6 hours by the [Update profile dashboard](.github/workflows/update-profile-dashboard.yml) workflow, which runs [scripts/generate_galaxy_dashboard.py](scripts/generate_galaxy_dashboard.py). Each panel is its own image, so clicking the CISA KEV panel opens Cyber Simplified, the SEC filings and stock mood panel opens Finance Simplified, and the crypto panel opens Crypto Simplified. If a feed is briefly unreachable, the last good values stay on the panel.
+
+The dashboard sections below are refreshed every 6 hours by the [Update live dashboards](.github/workflows/update-dashboard.yml) GitHub Actions workflow, which runs [`scripts/update_dashboard.py`](scripts/update_dashboard.py) (Python standard library only). It reads public endpoints on both sites and rewrites only the content between the dashboard markers. If a site is briefly unreachable, the last good data stays in place. All times are Pacific Time (PT).
 
 ## Connect
 
 - Cyber Simplified: https://getcybersimplified.com · IT & OT Security Consulting: https://getcybersimplified.com/consulting/
 - Finance Simplified: https://getfinancesimplified.com
+- Crypto Simplified: https://getcryptosimplified.com
 - LinkedIn: https://www.linkedin.com/in/nathanpbarnes/
 - X: https://x.com/nullnoob
 - YouTube: https://www.youtube.com/@nullnoob

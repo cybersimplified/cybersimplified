@@ -26,19 +26,37 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate dashboard.svg (Python standard library only)
-        run: python3 scripts/generate_dashboard.py
+      - name: Regenerate galaxy dashboard panels in assets/ (Python standard library only)
+        run: python3 scripts/generate_galaxy_dashboard.py --root .
 
-      - name: Validate SVG is well-formed XML
-        run: python3 -c "import xml.dom.minidom as m; m.parse('dashboard.svg'); print('dashboard.svg is well-formed XML')"
-
-      - name: Commit dashboard.svg if it changed
+      - name: Validate panel SVGs are well-formed XML with no scripts
         run: |
-          if [ -n "$(git status --porcelain -- dashboard.svg)" ]; then
+          python3 - <<'PY'
+          import os, xml.dom.minidom as m
+          panels = [
+              "assets/profile-hero.svg",
+              "assets/panel-cyber.svg",
+              "assets/panel-finance.svg",
+              "assets/panel-crypto.svg",
+              "assets/panel-footer.svg",
+          ]
+          for p in panels:
+              if not os.path.exists(p):
+                  raise SystemExit("missing panel: " + p)
+              m.parse(p)
+              with open(p, encoding="utf-8") as fh:
+                  if "<script" in fh.read().lower():
+                      raise SystemExit(p + " contains <script>")
+              print(p, "is well-formed XML")
+          PY
+
+      - name: Commit assets/*.svg if they changed
+        run: |
+          if [ -n "$(git status --porcelain -- assets)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add dashboard.svg
-            git commit -m "chore: refresh profile dashboard"
+            git add assets/*.svg
+            git commit -m "chore: refresh profile dashboard panels"
             # Normal fast-forward push only. Never force-push.
             # If branch protection on main is later tightened to require pull requests,
             # replace the push below with a PR step (for example peter-evans/create-pull-request,
