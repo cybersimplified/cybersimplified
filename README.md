@@ -38,7 +38,7 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Si
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 23, 2026 5:40 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 23, 2026 2:52 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -67,24 +67,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 151 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 159 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 225 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 152 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 72 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 273 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 286 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 528 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 117 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 134 ms |
 
-**5/5** checked endpoints healthy - probed Dec 23, 2026 5:40 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 23, 2026 2:52 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-23** - CS-101: POST / 520 fix, A2A skill examples and OPTIONS preflight, Glama link, copy cleanup
+- **2026-12-23** - CS-99 + CS-97: A2A endpoint, AEO pages, agent discovery and copy fixes
+- **2026-12-22** - CS-96: KEV unavailable wording, Buy Me a Coffee URL, /stack-check/ og:url, non-KEV CVE pages, link fixes, x402 POST url check
 - **2026-12-21** - CS-95: Phase 1 audit upgrades
 - **2026-12-21** - CS-93: mobile homepage hero / map dock overlap
 - **2026-12-21** - CS-92: consulting label sweep to "IT & OT Security Consulting"
-- **2026-12-21** - CS-91: Live map tab counts, dedicated Live Map without hero overlay, KEV strip hardening, collapsible sidebar
-- **2026-12-21** - Wave 17: 4-Tab Homepage, 4-Column Footer, Standing Copy Update, Live Trending, SVG Grade Badges, ASN Pages & Dynamic OG Cards
-- **2026-12-21** - Wave 14: Agent/MCP Discovery Cards, x402 Base Mainnet Attribution & Ledger, Bulk IOC Triage, Pre-KEV Radar & Signal Moats
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -95,9 +95,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 23, 2026 5:40 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 23, 2026 2:52 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 288 ms) - checked Dec 23, 2026 5:40 AM PT
+Site reachable (HTTP 200, 360 ms) - checked Dec 23, 2026 2:52 PM PT
 
 #### Latest Congress and insider filings
 
@@ -130,7 +130,7 @@ More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml
 <!-- PART:finance-scale:START -->
 | Measure | Count |
 |---|---|
-| Documented public REST API endpoints (under /api/v1/) | 37 |
+| Documented public REST API endpoints (under /api/v1/) | 38 |
 | Read-only MCP tools for AI agents | 23 |
 | Public RSS filing feeds | 3 |
 
