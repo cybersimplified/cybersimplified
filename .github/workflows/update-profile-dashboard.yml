@@ -26,8 +26,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate galaxy dashboard panels in assets/ (Python standard library only)
-        run: python3 scripts/generate_galaxy_dashboard.py --root .
+      - name: Regenerate skyline dashboard panels in assets/ (Python standard library only)
+        run: python3 scripts/generate_skyline_dashboard.py --root .
 
       - name: Validate panel SVGs are well-formed XML with no scripts
         run: |
