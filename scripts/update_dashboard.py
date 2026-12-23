@@ -3,7 +3,7 @@
 
 Zero third-party dependencies (Python 3.9+ standard library only).
 
-Sources (all public, read-only GET requests):
+Sources (all public, read-only requests):
   Cyber Simplified
     - https://getcybersimplified.com/data/kev.json           latest CISA KEV additions
     - https://getcybersimplified.com/data/ics.json           latest CISA ICS advisories
@@ -14,6 +14,7 @@ Sources (all public, read-only GET requests):
     - https://getfinancesimplified.com/feeds/insider-buys.xml latest insider open-market buys
     - https://getfinancesimplified.com/changelog             recent site updates
     - https://getfinancesimplified.com/llms.txt              dataset / endpoint scale
+    - https://getfinancesimplified.com/api/mcp (tools/list)  live read-only MCP tool count
 
 Graceful fallback: if a source cannot be fetched or parsed, the previously published
 content for that part of the dashboard is kept (with a note showing its last good
@@ -88,6 +89,91 @@ def _fetch_once(req):
         return e.code, b""
     except Exception:
         return None, b""
+
+
+def post_jsonrpc(url, payload):
+    """POST one JSON-RPC request; returns (status, body, content_type).
+
+    A single attempt on purpose: MCP endpoints are rate limited, and the caller
+    falls back to the previously published value when the live call fails.
+    """
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(url, data=data, method="POST", headers={
+        "User-Agent": UA,
+        "Accept": "application/json, text/event-stream",
+        "Content-Type": "application/json",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            body = r.read(MAX_BYTES + 1)
+            if len(body) > MAX_BYTES:
+                return r.status, b"", ""
+            return r.status, body, r.headers.get("Content-Type", "") or ""
+    except urllib.error.HTTPError as e:
+        return e.code, b"", ""
+    except Exception:
+        return None, b"", ""
+
+
+def parse_jsonrpc(body):
+    """Decode a JSON-RPC response sent as plain JSON or as Server-Sent Events (data: lines)."""
+    text = body.decode("utf-8", "replace").strip()
+    if not text:
+        return None
+    try:
+        return json.loads(text)
+    except ValueError:
+        pass
+    messages = []
+    for chunk in re.split(r"\r?\n\r?\n", text):
+        data = "\n".join(line[5:].lstrip() for line in chunk.splitlines() if line.startswith("data:"))
+        if not data:
+            continue
+        try:
+            messages.append(json.loads(data))
+        except ValueError:
+            continue
+    for msg in messages:
+        if isinstance(msg, dict) and ("result" in msg or "error" in msg):
+            return msg
+    return None
+
+
+MCP_COUNT_RE = re.compile(r"\|\s*Read-only MCP tools for AI agents\s*\|\s*(\d+)\s*\|")
+
+
+def live_mcp_tool_count(url):
+    """Count tools returned by a live MCP tools/list call, or None if unavailable.
+
+    Follows nextCursor pagination (bounded) and returns None for errors, empty
+    lists or incomplete pagination so a bad response never publishes 0.
+    """
+    total, cursor = 0, None
+    for _ in range(5):
+        params = {"cursor": cursor} if cursor else {}
+        status, body, _ = post_jsonrpc(url, {"jsonrpc": "2.0", "id": 1, "method": "tools/list", "params": params})
+        if status != 200:
+            return None
+        msg = parse_jsonrpc(body)
+        if not isinstance(msg, dict) or "error" in msg:
+            return None
+        result = msg.get("result")
+        if not isinstance(result, dict) or not isinstance(result.get("tools"), list):
+            return None
+        total += len(result["tools"])
+        cursor = result.get("nextCursor")
+        if not cursor:
+            return total if total > 0 else None
+    return None
+
+
+def previous_mcp_tool_count(previous):
+    """Read the MCP tool count last published in the finance-scale part of README.md."""
+    m = MCP_COUNT_RE.search(previous or "")
+    if not m:
+        return None
+    n = int(m.group(1))
+    return n if n > 0 else None
 
 
 def md(text, limit=110):
@@ -320,23 +406,26 @@ def fs_filings():
     return "\n".join(lines)
 
 
-def fs_scale():
+def fs_scale(previous=None):
     status, body, _ = fetch(FS + "/llms.txt")
     if status != 200:
         return None
     text = body.decode("utf-8", "replace")
     endpoints = sorted(set(re.findall(r"/api/v1/[a-z0-9/_-]+", text)))
-    mcp_tools = []
-    m = re.search(r"Tools:\s*([a-z0-9_,\s]+)\.", text)
-    if m:
-        mcp_tools = [t.strip() for t in m.group(1).split(",") if t.strip()]
-    if not endpoints and not mcp_tools:
+    # MCP tools are counted from the live MCP server (tools/list), not from the
+    # llms.txt tool list, which can lag behind newly added tools. If the live
+    # call fails (timeout, 429, 5xx, bad response), keep the count already
+    # published in README.md rather than falling back to llms.txt or writing 0.
+    mcp_count = live_mcp_tool_count(FS + "/api/mcp")
+    if mcp_count is None:
+        mcp_count = previous_mcp_tool_count(previous)
+    if not endpoints and not mcp_count:
         return None
     lines = ["| Measure | Count |", "|---|---|"]
     if endpoints:
         lines.append("| Documented public REST API endpoints (under /api/v1/) | %d |" % len(endpoints))
-    if mcp_tools:
-        lines.append("| Read-only MCP tools for AI agents | %d |" % len(mcp_tools))
+    if mcp_count:
+        lines.append("| Read-only MCP tools for AI agents | %d |" % mcp_count)
     feeds = len(set(re.findall(r"/feeds/[a-z-]+\.xml", text)))
     if feeds:
         lines.append("| Public RSS filing feeds | %d |" % feeds)
@@ -436,7 +525,7 @@ def build():
         "",
         "#### Dataset and platform scale",
         "",
-        resolve("finance-scale", fs_scale(), old_f, state, stamp, log),
+        resolve("finance-scale", fs_scale(old_f.get("finance-scale")), old_f, state, stamp, log),
         "",
         "#### Recent Finance Simplified updates",
         "",
