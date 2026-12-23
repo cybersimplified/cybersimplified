@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getcybersimplified/cyber-simplified",
+  "title": "Cyber Simplified",
+  "description": "Read-only cyber threat intel & passive checks: CISA KEV, DNS/DMARC, hashes, IP geo, and wallets.",
+  "websiteUrl": "https://getcybersimplified.com/developers/#mcp",
+  "repository": {
+    "url": "https://github.com/cybersimplified/cybersimplified",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://getcybersimplified.com/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://getcybersimplified.com/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getcybersimplified.com/mcp"
+    }
+  ]
+}

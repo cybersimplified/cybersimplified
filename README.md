@@ -2,7 +2,7 @@
 
 **AI Cybersecurity · OT/ICS Security · Systems Builder**
 
-Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance Simplified](https://getfinancesimplified.com)**. I build practical, plain-language security and market-intelligence platforms, automation for IT and operational technology teams, and AI-agent tooling (REST APIs, MCP servers and structured datasets) on top of official public data.
+Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance Simplified](https://getfinancesimplified.com)**. I build practical, plain language security and market-intelligence platforms, automation for IT and operational technology teams, and AI-agent tooling (REST APIs, MCP servers and structured datasets) on top of official public data.
 
 [![Cyber Simplified](https://img.shields.io/badge/Cyber%20Simplified-getcybersimplified.com-0b7285?style=flat-square)](https://getcybersimplified.com)
 [![Finance Simplified](https://img.shields.io/badge/Finance%20Simplified-getfinancesimplified.com-1c7ed6?style=flat-square)](https://getfinancesimplified.com)
@@ -17,7 +17,7 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)** and **[Finance
 | Area | What I work on |
 |---|---|
 | **AI cybersecurity** | AI-agent-ready security data: MCP servers, OpenAPI-described REST APIs, machine-readable datasets and agent discovery files. |
-| **OT / ICS security** | CISA ICS advisories, OT exposure signals, and [IT / OT security consulting](https://getcybersimplified.com/services/) for industrial environments. |
+| **OT / ICS security** | CISA ICS advisories, OT exposure signals, and [IT & OT Security Consulting](https://getcybersimplified.com/consulting/) for industrial environments. |
 | **Detection engineering** | Threat hunting queries across Sigma, KQL, Splunk SPL and YARA, mapped to MITRE ATT&CK. |
 | **Threat intelligence** | CISA KEV, EPSS/CVSS scoring, emerging threats, crypto threat signals and notable attacks. |
 | **Market intelligence** | Congress STOCK Act trades, SEC Form 4 insider trades, 13F holdings, lobbying and federal contracts. |
@@ -163,7 +163,7 @@ The dashboard sections above are refreshed every 6 hours by the [Update live das
 
 ## Connect
 
-- Cyber Simplified: https://getcybersimplified.com · IT / OT Security Consulting: https://getcybersimplified.com/services/
+- Cyber Simplified: https://getcybersimplified.com · IT & OT Security Consulting: https://getcybersimplified.com/consulting/
 - Finance Simplified: https://getfinancesimplified.com
 - LinkedIn: https://www.linkedin.com/in/nathanpbarnes/
 - X: https://x.com/nullnoob
@@ -177,4 +177,4 @@ Enjoying this open-source work? Your support helps keep it growing. Thank you!
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/cybersimplified)
 [![Base / ETH Tips](https://img.shields.io/badge/Base_%2F_ETH_Tips-0052FF?style=for-the-badge&logo=coinbase&logoColor=white)](https://basescan.org/address/0x2F302eF0f38771854b1519b580d50a0437775809)
 
-Base / ETH (USDC / ETH): `0x2F302eF0f38771854b1519b580d50a0437775809` (`npbar.cb.id`) — double-check the network (Base) before sending.
+Base / ETH (USDC / ETH): `0x2F302eF0f38771854b1519b580d50a0437775809` (`npbar.cb.id`), double-check the network (Base) before sending.
