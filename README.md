@@ -39,20 +39,20 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Si
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 23, 2026 9:57 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 24, 2026 5:45 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
 <!-- PART:cyber-threat-intel:START -->
-**CISA Known Exploited Vulnerabilities:** 1,863 catalog entries (catalog version 2026.12.22).
+**CISA Known Exploited Vulnerabilities:** 1,867 catalog entries (catalog version 2026.12.23).
 
 | Added to KEV | CVE | Vendor / product | Vulnerability | Ransomware use |
 |---|---|---|---|---|
+| 2026-12-23 | [CVE-2026-156442](https://getcybersimplified.com/cve/CVE-2026-156442/) | Quantum / CatDV | Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL… | Unknown |
+| 2026-12-23 | [CVE-2026-156441](https://getcybersimplified.com/cve/CVE-2026-156441/) | Quantum / CatDV | Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Unknown |
+| 2026-12-23 | [CVE-2026-144980](https://getcybersimplified.com/cve/CVE-2026-144980/) | Six Apart / Movable Type | Six Apart Movable Type Observable Discrepancy Vulnerability | Unknown |
+| 2026-12-23 | [CVE-2026-125615](https://getcybersimplified.com/cve/CVE-2026-125615/) | Six Apart / Movable Type | Six Apart Movable Type OS Command Injection Vulnerability | Unknown |
 | 2026-12-22 | [CVE-2026-145459](https://getcybersimplified.com/cve/CVE-2026-145459/) | Apple / iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerability | Unknown |
-| 2026-12-22 | [CVE-2026-138442](https://getcybersimplified.com/cve/CVE-2026-138442/) | ServiceNow / ServiceNow AI Platform | ServiceNow AI Platform Unsafe Reflection Vulnerability | Unknown |
-| 2026-12-18 | [CVE-2026-155117](https://getcybersimplified.com/cve/CVE-2026-155117/) | Mitel / MiCollab | Mitel MiCollab Untrusted Search Path Vulnerability | Unknown |
-| 2026-12-18 | [CVE-2026-155112](https://getcybersimplified.com/cve/CVE-2026-155112/) | Mitel / MiCollab | Mitel MiCollab OS Command Injection Vulnerability | Unknown |
-| 2026-12-18 | [CVE-2026-155111](https://getcybersimplified.com/cve/CVE-2026-155111/) | Mitel / MiCollab | Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerabil… | Unknown |
 
 **Latest CISA ICS / OT advisories:**
 
@@ -68,13 +68,13 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 101 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 315 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 506 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 112 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 88 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 338 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 388 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 516 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 120 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 114 ms |
 
-**5/5** checked endpoints healthy - probed Dec 23, 2026 9:57 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 24, 2026 5:45 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
@@ -96,9 +96,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 23, 2026 9:57 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 24, 2026 5:45 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 230 ms) - checked Dec 23, 2026 9:57 PM PT
+Site reachable (HTTP 200, 4,750 ms) - checked Dec 24, 2026 5:45 AM PT
 
 #### Latest Congress and insider filings
 
@@ -119,9 +119,9 @@ Site reachable (HTTP 200, 230 ms) - checked Dec 23, 2026 9:57 PM PT
 |---|---|
 | 2026-12-23 | [VP Hsu Kuo-chin bought 300 shares of TSM (Taiwan Semiconductor Manufacturing Co Ltd) on 2026-12-21, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-23 | [VP Yuan Lipen bought 1,000 shares of TSM (Taiwan Semiconductor Manufacturing Co Ltd) on 2026-12-22, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-23 | [Chief of Software Digital & AI Oshana Robert bought 16 shares of ADI (Analog Devices Inc) on 2026-12-21, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 1,961,061 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 740,290 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-16, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
-| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 377,258 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-17, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 
 More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml) - [Insider buys feed](https://getfinancesimplified.com/feeds/insider-buys.xml)
 <!-- PART:finance-filings:END -->
