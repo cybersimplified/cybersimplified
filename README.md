@@ -16,6 +16,7 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Si
 
 [![Cyber Simplified](https://img.shields.io/badge/Cyber%20Simplified-getcybersimplified.com-0b7285?style=flat-square)](https://getcybersimplified.com)
 [![Finance Simplified](https://img.shields.io/badge/Finance%20Simplified-getfinancesimplified.com-1c7ed6?style=flat-square)](https://getfinancesimplified.com)
+[![Crypto Simplified](https://img.shields.io/badge/Crypto%20Simplified-getcryptosimplified.com-f08c00?style=flat-square)](https://getcryptosimplified.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nathanpbarnes-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nathanpbarnes/)
 [![X](https://img.shields.io/badge/X-@nullnoob-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/nullnoob)
 [![YouTube](https://img.shields.io/badge/YouTube-@nullnoob-ff0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@nullnoob)
@@ -155,6 +156,41 @@ Full history: [Finance Simplified changelog](https://getfinancesimplified.com/ch
 
 ---
 
+## Crypto Simplified
+
+**[Crypto Simplified](https://getcryptosimplified.com)** is the third platform in the Simplified trilogy: a crypto, DeFi and meme-token investigation and analysis hub. It brings on-chain forensics (wallet flows, holder distribution, liquidity concentration and contract risk flags), derivatives and market structure metrics, and project dossiers into one place, with a read-only agent layer (REST API, MCP server, A2A endpoint and Base USDC x402 pay-per-call routes) so people and AI agents can work from the same structured data.
+
+#### Links
+
+| Resource | Link |
+|---|---|
+| Platform | [getcryptosimplified.com](https://getcryptosimplified.com) |
+| Developers and agents | [getcryptosimplified.com/developers](https://getcryptosimplified.com/developers) |
+| MCP server | [getcryptosimplified.com/mcp](https://getcryptosimplified.com/mcp) |
+| Official MCP Registry | [`com.getcryptosimplified/crypto-simplified` 2.2.0](https://registry.modelcontextprotocol.io/v0/servers?search=com.getcryptosimplified) |
+| Glama | [crypto-simplified MCP connector](https://glama.ai/mcp/connectors/com.getcryptosimplified/crypto-simplified) |
+| Public docs and examples | [cybersimplified/cryptosimplified](https://github.com/cybersimplified/cryptosimplified) |
+
+#### Roadmap
+
+**Core functionality first (next)**
+
+- Multi-chain meme screener expansion with server-side anti-noise and risk-flag filtering, built on compliant multi-chain DEX and on-chain data sources.
+- Global search and UI polish.
+- Continuous creator wallet reputation scoring.
+- Browsable `/datasets` hub with structured, continuously updated datasets.
+- Crypto-only `/news` section and digest signup.
+- Delta-only, low-token agent and x402 feeds.
+
+**Planned after core functionality**
+
+- Companion read-only Telegram war-room bot for alerts, dossier checks and group lookups (non-custodial).
+- **TGE & Distribution Forensics:** a dedicated `/tge` Forensics Board alongside `/memes`, with sortable columns such as Claimable / Liquidity, Claimed %, Moved to CEX %, Cluster Flag, US Access and Contract Audit, clicking through into token dossiers and wallet-cluster views. It covers airdrop and claim-contract audits, wallet-cluster and post-claim flow tracking, Claimable / Liquidity stress checks, comparable past token generation event (TGE) cohorts, and timestamped geo-restriction and regulatory evidence panels, inspired by cases such as jurisdiction restrictions on airdrop rewards.
+
+Full roadmap: [cryptosimplified README](https://github.com/cybersimplified/cryptosimplified#roadmap)
+
+---
+
 ## Public repositories and roadmap
 
 | Repository | What it contains | Status |
@@ -163,6 +199,7 @@ Full history: [Finance Simplified changelog](https://getfinancesimplified.com/ch
 | [it-security-toolkit](https://github.com/cybersimplified/it-security-toolkit) | Read-only scripts progressing from help desk diagnostics to sysadmin checks, security hardening audits and threat hunting triage. | Available |
 | [compliance-frameworks-toolkit](https://github.com/cybersimplified/compliance-frameworks-toolkit) | NIST publication catalog with an update checker, plus original readiness checklists, a scoping questionnaire and a project roadmap template for NIST CSF 2.0, OT/ICS, PCI DSS, HIPAA, SOC 2, CCPA and GDPR. | Available |
 | [financesimplified](https://github.com/cybersimplified/financesimplified) | Open-source Python backtesting and out-of-sample validation toolkit plus TradingView Pine Script v5 educational strategy templates. | Available |
+| [cryptosimplified](https://github.com/cybersimplified/cryptosimplified) | Public documentation, schemas and connection examples for the Crypto Simplified MCP, A2A and x402 agent endpoints. | Available |
 | Certification labs and walkthroughs | Hands-on labs that pair with certification exam prep, with TryHackMe, Hack The Box and VulnHub walkthroughs on [YouTube](https://www.youtube.com/@nullnoob) and companion articles. | Planned |
 
 ---
