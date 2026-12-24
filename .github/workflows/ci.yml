@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python syntax check
+        run: python -m py_compile scripts/*.py && echo "py_compile ok"
+
+      - name: Check dashboard markers in README
+        run: |
+          python - <<'PY'
+          s = open("README.md", encoding="utf-8").read()
+          for sec in ["CYBER-DASHBOARD", "FINANCE-DASHBOARD"]:
+              a, b = f"<!-- {sec}:START -->", f"<!-- {sec}:END -->"
+              assert s.count(a) == 1 and s.count(b) == 1 and s.find(a) < s.find(b), f"bad markers: {sec}"
+              print(f"ok  {sec} markers")
+          PY
+
+      - name: Validate panel SVGs and JSON metadata
+        run: |
+          python - <<'PY'
+          import glob, json, xml.dom.minidom as m
+          for p in sorted(glob.glob("assets/*.svg")) + ["dashboard.svg"]:
+              m.parse(p)
+              print(f"ok  {p}")
+          json.load(open("server.json", encoding="utf-8"))
+          print("ok  server.json")
+          PY

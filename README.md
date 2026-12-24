@@ -10,9 +10,19 @@
 
 # NullNoob
 
-**AI Cybersecurity · OT/ICS Security · Systems Builder**
+**IT/OT Cybersecurity · AI & Agent Security · Detection Engineering**
 
-Founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Simplified](https://getfinancesimplified.com)** and **[Crypto Simplified](https://getcryptosimplified.com)**. I build practical, plain language security and market-intelligence platforms, automation for IT and operational technology teams, and AI-agent tooling (REST APIs, MCP servers and structured datasets) on top of official public data.
+I work on IT and OT/ICS security, AI and agent security, and detection engineering, and I build the open security tooling linked below. I am the founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Simplified](https://getfinancesimplified.com)** and **[Crypto Simplified](https://getcryptosimplified.com)**, practical platforms and AI-agent tooling (REST APIs, MCP servers and structured datasets) built on official public data.
+
+## Security projects
+
+| Project | Focus |
+|---|---|
+| [threat-hunting-queries](https://github.com/cybersimplified/threat-hunting-queries) | Defensive Sigma, KQL, Splunk SPL and YARA detection rules mapped to MITRE ATT&CK |
+| [it-security-toolkit](https://github.com/cybersimplified/it-security-toolkit) | Read-only sysadmin, network diagnostics and security audit scripts (Bash and Python) |
+| [compliance-frameworks-toolkit](https://github.com/cybersimplified/compliance-frameworks-toolkit) | IT/OT compliance checklists (NIST CSF 2.0, NIST SP 800-82, IEC 62443 and more) plus a NIST publication update checker |
+| [a2a-directory listing (merged)](https://github.com/sing1ee/a2a-directory/pull/129) | Finance, Cyber and Crypto Simplified agents listed in the community A2A agent directory |
+| [Cyber Simplified MCP server](https://getcybersimplified.com/mcp) | Agent-ready threat intelligence: CISA KEV, ICS/OT advisories, EPSS and CVSS |
 
 [![Cyber Simplified](https://img.shields.io/badge/Cyber%20Simplified-getcybersimplified.com-0b7285?style=flat-square)](https://getcybersimplified.com)
 [![Finance Simplified](https://img.shields.io/badge/Finance%20Simplified-getfinancesimplified.com-1c7ed6?style=flat-square)](https://getfinancesimplified.com)
@@ -33,6 +43,19 @@ Founder of **[Cyber Simplified](https://getcybersimplified.com)**, **[Finance Si
 | **Threat intelligence** | CISA KEV, EPSS/CVSS scoring, emerging threats, crypto threat signals and notable attacks. |
 | **Market intelligence** | Congress STOCK Act trades, SEC Form 4 insider trades, 13F holdings, lobbying and federal contracts. |
 | **Security education** | Hands-on labs, certification study material and walkthroughs (roadmap below). |
+
+---
+
+## Public repositories and roadmap
+
+| Repository | What it contains | Status |
+|---|---|---|
+| [threat-hunting-queries](https://github.com/cybersimplified/threat-hunting-queries) | Defensive Sigma, KQL, Splunk SPL and YARA detection rules mapped to MITRE ATT&CK, the public companion to Cyber Simplified's hunting query library. | Available |
+| [it-security-toolkit](https://github.com/cybersimplified/it-security-toolkit) | Read-only scripts progressing from help desk diagnostics to sysadmin checks, security hardening audits and threat hunting triage. | Available |
+| [compliance-frameworks-toolkit](https://github.com/cybersimplified/compliance-frameworks-toolkit) | NIST publication catalog with an update checker, plus original readiness checklists, a scoping questionnaire and a project roadmap template for NIST CSF 2.0, OT/ICS, PCI DSS, HIPAA, SOC 2, CCPA and GDPR. | Available |
+| [financesimplified](https://github.com/cybersimplified/financesimplified) | Open-source Python backtesting and out-of-sample validation toolkit plus TradingView Pine Script v5 educational strategy templates. | Available |
+| [cryptosimplified](https://github.com/cybersimplified/cryptosimplified) | Public documentation, schemas and connection examples for the Crypto Simplified MCP, A2A and x402 agent endpoints. | Available |
+| Certification labs and walkthroughs | Hands-on labs that pair with certification exam prep, with TryHackMe, Hack The Box and VulnHub walkthroughs on [YouTube](https://www.youtube.com/@nullnoob) and companion articles. | Planned |
 
 ---
 
@@ -191,24 +214,11 @@ Full roadmap: [cryptosimplified README](https://github.com/cybersimplified/crypt
 
 ---
 
-## Public repositories and roadmap
-
-| Repository | What it contains | Status |
-|---|---|---|
-| [threat-hunting-queries](https://github.com/cybersimplified/threat-hunting-queries) | Defensive Sigma, KQL, Splunk SPL and YARA detection rules mapped to MITRE ATT&CK, the public companion to Cyber Simplified's hunting query library. | Available |
-| [it-security-toolkit](https://github.com/cybersimplified/it-security-toolkit) | Read-only scripts progressing from help desk diagnostics to sysadmin checks, security hardening audits and threat hunting triage. | Available |
-| [compliance-frameworks-toolkit](https://github.com/cybersimplified/compliance-frameworks-toolkit) | NIST publication catalog with an update checker, plus original readiness checklists, a scoping questionnaire and a project roadmap template for NIST CSF 2.0, OT/ICS, PCI DSS, HIPAA, SOC 2, CCPA and GDPR. | Available |
-| [financesimplified](https://github.com/cybersimplified/financesimplified) | Open-source Python backtesting and out-of-sample validation toolkit plus TradingView Pine Script v5 educational strategy templates. | Available |
-| [cryptosimplified](https://github.com/cybersimplified/cryptosimplified) | Public documentation, schemas and connection examples for the Crypto Simplified MCP, A2A and x402 agent endpoints. | Available |
-| Certification labs and walkthroughs | Hands-on labs that pair with certification exam prep, with TryHackMe, Hack The Box and VulnHub walkthroughs on [YouTube](https://www.youtube.com/@nullnoob) and companion articles. | Planned |
-
----
-
 ## How the live dashboards stay current
 
 The animated galaxy and city dashboard at the top is refreshed every 6 hours by the [Update profile dashboard](.github/workflows/update-profile-dashboard.yml) workflow, which runs [scripts/generate_galaxy_dashboard.py](scripts/generate_galaxy_dashboard.py). Each panel is its own image, so clicking the CISA KEV panel opens Cyber Simplified, the SEC filings and stock mood panel opens Finance Simplified, and the crypto panel opens Crypto Simplified. If a feed is briefly unreachable, the last good values stay on the panel.
 
-The dashboard sections below are refreshed every 6 hours by the [Update live dashboards](.github/workflows/update-dashboard.yml) GitHub Actions workflow, which runs [`scripts/update_dashboard.py`](scripts/update_dashboard.py) (Python standard library only). It reads public endpoints on both sites and rewrites only the content between the dashboard markers. If a site is briefly unreachable, the last good data stays in place. All times are Pacific Time (PT).
+The dashboard sections above are refreshed every 6 hours by the [Update live dashboards](.github/workflows/update-dashboard.yml) GitHub Actions workflow, which runs [`scripts/update_dashboard.py`](scripts/update_dashboard.py) (Python standard library only). It reads public endpoints on both sites and rewrites only the content between the dashboard markers. If a site is briefly unreachable, the last good data stays in place. All times are Pacific Time (PT).
 
 ## Connect
 
