@@ -62,7 +62,7 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 26, 2026 4:55 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 26, 2026 1:44 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -91,24 +91,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 260 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 100 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 144 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 116 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 110 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 298 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 331 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 262 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 104 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 112 ms |
 
-**5/5** checked endpoints healthy - probed Dec 26, 2026 4:55 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 26, 2026 1:44 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-26** - 11:40 - CS-115: weekly briefing signup bar and API CTAs (release 5cbbdceb2b)
+- **2026-12-24** - 17:08 - CS-112: SOC threat map triage and homepage cleanup (release 4a32836529)
 - **2026-12-24** - 16:14 - CS-111: Phase 2 hero, map arcs and CVE starter rules (release 91cc28686f)
 - **2026-12-24** - 10:20 - CS-109: stale module import after a release (release c29e0daffb)
 - **2026-12-23** - CS-105: OWASP audit fixes (backend)
 - **2026-12-23** - CS-102: leftovers
-- **2026-12-23** - CS-101: POST / 520 fix, A2A skill examples and OPTIONS preflight, Glama link, copy cleanup
-- **2026-12-23** - CS-99 + CS-97: A2A endpoint, AEO pages, agent discovery and copy fixes
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 26, 2026 4:55 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 26, 2026 1:44 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 1,903 ms) - checked Dec 26, 2026 4:55 AM PT
+Site reachable (HTTP 200, 1,716 ms) - checked Dec 26, 2026 1:44 PM PT
 
 #### Latest Congress and insider filings
 
