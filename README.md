@@ -62,7 +62,7 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 27, 2026 2:11 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 27, 2026 10:15 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -91,13 +91,13 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 264 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 127 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 298 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 125 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 128 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 278 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 101 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 140 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 284 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 275 ms |
 
-**5/5** checked endpoints healthy - probed Dec 27, 2026 2:11 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 27, 2026 10:15 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 27, 2026 2:11 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 27, 2026 10:15 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 351 ms) - checked Dec 27, 2026 2:11 PM PT
+Site reachable (HTTP 200, 454 ms) - checked Dec 27, 2026 10:15 PM PT
 
 #### Latest Congress and insider filings
 
