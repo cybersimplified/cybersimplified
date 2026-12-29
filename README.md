@@ -62,20 +62,20 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 28, 2026 5:49 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 29, 2026 6:57 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
 <!-- PART:cyber-threat-intel:START -->
-**CISA Known Exploited Vulnerabilities:** 1,867 catalog entries (catalog version 2026.12.23).
+**CISA Known Exploited Vulnerabilities:** 1,870 catalog entries (catalog version 2026.12.28).
 
 | Added to KEV | CVE | Vendor / product | Vulnerability | Ransomware use |
 |---|---|---|---|---|
+| 2026-12-28 | [CVE-2026-155261](https://getcybersimplified.com/cve/CVE-2026-155261/) | Rocket Software / Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Fu… | Unknown |
+| 2026-12-28 | [CVE-2026-152654](https://getcybersimplified.com/cve/CVE-2026-152654/) | SonicWall / SMA1000 Appliances | SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or C… | Unknown |
+| 2026-12-28 | [CVE-2026-139968](https://getcybersimplified.com/cve/CVE-2026-139968/) | Six Apart / Movable Type | Six Apart Movable Type Code Injection Vulnerability | Unknown |
 | 2026-12-23 | [CVE-2026-156442](https://getcybersimplified.com/cve/CVE-2026-156442/) | Quantum / CatDV | Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL… | Unknown |
 | 2026-12-23 | [CVE-2026-156441](https://getcybersimplified.com/cve/CVE-2026-156441/) | Quantum / CatDV | Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Unknown |
-| 2026-12-23 | [CVE-2026-144980](https://getcybersimplified.com/cve/CVE-2026-144980/) | Six Apart / Movable Type | Six Apart Movable Type Observable Discrepancy Vulnerability | Unknown |
-| 2026-12-23 | [CVE-2026-125615](https://getcybersimplified.com/cve/CVE-2026-125615/) | Six Apart / Movable Type | Six Apart Movable Type OS Command Injection Vulnerability | Unknown |
-| 2026-12-22 | [CVE-2026-145459](https://getcybersimplified.com/cve/CVE-2026-145459/) | Apple / iOS and iPadOS | Apple iOS and iPadOS SQL Injection Vulnerability | Unknown |
 
 **Latest CISA ICS / OT advisories:**
 
@@ -91,24 +91,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 228 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 114 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 146 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 308 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 97 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 130 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 90 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 182 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 76 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 60 ms |
 
-**5/5** checked endpoints healthy - probed Dec 28, 2026 5:49 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 29, 2026 6:57 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-28** - 18:29 - Catalog status, smoke gate, C8 live check, validation (release e1056165ef)
 - **2026-12-28** - 16:51 - B10 live tier switch and C8 MSP trial (release 354d8f4c34)
 - **2026-12-28** - 15:12 - Claude audit A4, B8, B10 prepared, C6 snapshots
 - **2026-12-27** - 09:58 - CS-118 follow-up: honest tracking copy, Pricing opens plans (release 023955415c)
 - **2026-12-27** - 09:47 - CS-118: homepage fixes, Pricing link, visitor beacon (release fe0de742ff)
 - **2026-12-26** - 21:57 - CS-117: threat map victim beacons and Active Threat Campaigns (release aef0eaf922)
-- **2026-12-26** - 12:04 - CS-116: contextual conversion modals (release d63fd5a842)
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 28, 2026 5:49 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 29, 2026 6:57 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 1,428 ms) - checked Dec 28, 2026 5:49 PM PT
+Site reachable (HTTP 200, 1,263 ms) - checked Dec 29, 2026 6:57 AM PT
 
 #### Latest Congress and insider filings
 
@@ -154,8 +154,8 @@ More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml
 <!-- PART:finance-scale:START -->
 | Measure | Count |
 |---|---|
-| Documented public REST API endpoints (under /api/v1/) | 38 |
-| Read-only MCP tools for AI agents | 23 |
+| Documented public REST API endpoints (under /api/v1/) | 39 |
+| Read-only MCP tools for AI agents | 24 |
 | Public RSS filing feeds | 3 |
 
 Coverage: Congress STOCK Act trades (House and Senate), SEC Form 4 insider trades, 13F fund holdings, lobbying and federal contracts, from official US sources.
