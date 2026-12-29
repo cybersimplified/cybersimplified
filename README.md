@@ -62,7 +62,7 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 28, 2026 8:43 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 28, 2026 5:49 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -91,24 +91,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 372 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 388 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 2,315 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 289 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 344 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 228 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 114 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 146 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 308 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 97 ms |
 
-**5/5** checked endpoints healthy - probed Dec 28, 2026 8:43 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 28, 2026 5:49 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-28** - 16:51 - B10 live tier switch and C8 MSP trial (release 354d8f4c34)
+- **2026-12-28** - 15:12 - Claude audit A4, B8, B10 prepared, C6 snapshots
 - **2026-12-27** - 09:58 - CS-118 follow-up: honest tracking copy, Pricing opens plans (release 023955415c)
 - **2026-12-27** - 09:47 - CS-118: homepage fixes, Pricing link, visitor beacon (release fe0de742ff)
 - **2026-12-26** - 21:57 - CS-117: threat map victim beacons and Active Threat Campaigns (release aef0eaf922)
 - **2026-12-26** - 12:04 - CS-116: contextual conversion modals (release d63fd5a842)
-- **2026-12-26** - 11:40 - CS-115: weekly briefing signup bar and API CTAs (release 5cbbdceb2b)
-- **2026-12-24** - 17:08 - CS-112: SOC threat map triage and homepage cleanup (release 4a32836529)
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 28, 2026 8:43 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 28, 2026 5:49 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 1,276 ms) - checked Dec 28, 2026 8:43 AM PT
+Site reachable (HTTP 200, 1,428 ms) - checked Dec 28, 2026 5:49 PM PT
 
 #### Latest Congress and insider filings
 
@@ -144,7 +144,7 @@ Site reachable (HTTP 200, 1,276 ms) - checked Dec 28, 2026 8:43 AM PT
 | 2026-12-23 | [VP Hsu Kuo-chin bought 300 shares of TSM (Taiwan Semiconductor Manufacturing Co Ltd) on 2026-12-21, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-23 | [VP Yuan Lipen bought 1,000 shares of TSM (Taiwan Semiconductor Manufacturing Co Ltd) on 2026-12-22, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 | 2026-12-23 | [Chief of Software Digital & AI Oshana Robert bought 16 shares of ADI (Analog Devices Inc) on 2026-12-21, filed 2026-12-23. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
-| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 1,961,061 shares of DAL (Delta AIR Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
+| 2026-12-18 | [10% Owner Berkshire Hathaway Inc bought 1,961,061 shares of DAL (Delta Air Lines, Inc.) on 2026-12-18, filed 2026-12-18. Form 4 code P.](https://getfinancesimplified.com/insiders/buys) |
 
 More: [Congress trades feed](https://getfinancesimplified.com/feeds/congress.xml) - [Insider buys feed](https://getfinancesimplified.com/feeds/insider-buys.xml)
 <!-- PART:finance-filings:END -->
