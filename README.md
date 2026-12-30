@@ -62,20 +62,20 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 29, 2026 10:12 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 30, 2026 6:13 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
 <!-- PART:cyber-threat-intel:START -->
-**CISA Known Exploited Vulnerabilities:** 1,870 catalog entries (catalog version 2026.12.28).
+**CISA Known Exploited Vulnerabilities:** 1,874 catalog entries (catalog version 2026.12.29).
 
 | Added to KEV | CVE | Vendor / product | Vulnerability | Ransomware use |
 |---|---|---|---|---|
+| 2026-12-29 | [CVE-2026-52728](https://getcybersimplified.com/cve/CVE-2026-52728/) | pluginsGLPI / GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Unknown |
+| 2026-12-29 | [CVE-2026-161211](https://getcybersimplified.com/cve/CVE-2026-161211/) | Validator / Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | Unknown |
+| 2026-12-29 | [CVE-2026-149358](https://getcybersimplified.com/cve/CVE-2026-149358/) | CAREL / boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | Unknown |
+| 2026-12-29 | [CVE-2020-15175](https://getcybersimplified.com/cve/CVE-2020-15175/) | GLPI Project / Teclib / GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | Unknown |
 | 2026-12-28 | [CVE-2026-155261](https://getcybersimplified.com/cve/CVE-2026-155261/) | Rocket Software / Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Fu… | Unknown |
-| 2026-12-28 | [CVE-2026-152654](https://getcybersimplified.com/cve/CVE-2026-152654/) | SonicWall / SMA1000 Appliances | SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or C… | Unknown |
-| 2026-12-28 | [CVE-2026-139968](https://getcybersimplified.com/cve/CVE-2026-139968/) | Six Apart / Movable Type | Six Apart Movable Type Code Injection Vulnerability | Unknown |
-| 2026-12-23 | [CVE-2026-156442](https://getcybersimplified.com/cve/CVE-2026-156442/) | Quantum / CatDV | Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL… | Unknown |
-| 2026-12-23 | [CVE-2026-156441](https://getcybersimplified.com/cve/CVE-2026-156441/) | Quantum / CatDV | Quantum CatDV Server Missing Authentication for Critical Function Vulnerability | Unknown |
 
 **Latest CISA ICS / OT advisories:**
 
@@ -91,13 +91,13 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 224 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 93 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 232 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 107 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 91 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 210 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 193 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 300 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 190 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 200 ms |
 
-**5/5** checked endpoints healthy - probed Dec 29, 2026 10:12 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 30, 2026 6:13 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 29, 2026 10:12 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 30, 2026 6:13 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 50 ms) - checked Dec 29, 2026 10:12 PM PT
+Site reachable (HTTP 200, 1,738 ms) - checked Dec 30, 2026 6:13 AM PT
 
 #### Latest Congress and insider filings
 
@@ -130,11 +130,11 @@ Site reachable (HTTP 200, 50 ms) - checked Dec 29, 2026 10:12 PM PT
 
 | Published | Filing |
 |---|---|
+| 2026-12-28 | [David J. Taylor bought MPC](https://getfinancesimplified.com/congress/h20038113-1) |
 | 2026-12-23 | [Dwight Evans sold NVDA](https://getfinancesimplified.com/congress/h20038106-1) |
 | 2026-12-22 | [John Boozman bought HYBB](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-9) |
 | 2026-12-22 | [John Boozman bought GEM](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-8) |
 | 2026-12-22 | [John Boozman bought JMBS](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-7) |
-| 2026-12-22 | [John Boozman bought GIGB](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-6) |
 
 **Latest corporate insider open-market buys (SEC Form 4)**
 
