@@ -62,7 +62,7 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 30, 2026 3:35 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 30, 2026 10:10 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -91,24 +91,24 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 150 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 85 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 131 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 76 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 86 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 336 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 133 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 363 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 131 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 133 ms |
 
-**5/5** checked endpoints healthy - probed Dec 30, 2026 3:35 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 30, 2026 10:10 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
 
 <!-- PART:cyber-changelog:START -->
+- **2026-12-30** - : Grok Bot shopping partner (CS-132)
+- **2026-12-30** - : Zero-downtime deploys (CS-131)
 - **2026-12-30** - : Paid MCP URL check (CS-129)
 - **2026-12-30** - : x402 receipts and MCP settlement (CS-129)
 - **2026-12-29** - : KEV preview fix (release 3d1e35bccb, 19:13 PT)
 - **2026-12-29** - : Agent directory metadata (release 3d1e35bccb, 19:03 PT)
-- **2026-12-29** - : Consulting redirect, sitemap and copy cleanup (release 3d1e35bccb)
-- **2026-12-29** - : Claude Dec 29 audit, remaining Cyber items (release \`372a06d601\`)
 
 Full history: [Cyber Simplified changelog](https://getcybersimplified.com/changelog/)
 <!-- PART:cyber-changelog:END -->
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 30, 2026 3:35 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 30, 2026 10:10 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 2,108 ms) - checked Dec 30, 2026 3:35 PM PT
+Site reachable (HTTP 200, 843 ms) - checked Dec 30, 2026 10:10 PM PT
 
 #### Latest Congress and insider filings
 
