@@ -62,20 +62,20 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Dec 30, 2026 10:10 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Dec 31, 2026 6:26 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
 <!-- PART:cyber-threat-intel:START -->
-**CISA Known Exploited Vulnerabilities:** 1,874 catalog entries (catalog version 2026.12.29).
+**CISA Known Exploited Vulnerabilities:** 1,882 catalog entries (catalog version 2026.12.30).
 
 | Added to KEV | CVE | Vendor / product | Vulnerability | Ransomware use |
 |---|---|---|---|---|
-| 2026-12-29 | [CVE-2026-52728](https://getcybersimplified.com/cve/CVE-2026-52728/) | pluginsGLPI / GenericObject | pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability | Unknown |
-| 2026-12-29 | [CVE-2026-161211](https://getcybersimplified.com/cve/CVE-2026-161211/) | Validator / Nu.Validator | Validator Nu.Validator Improper Control of Generation of Code Vulnerability | Unknown |
-| 2026-12-29 | [CVE-2026-149358](https://getcybersimplified.com/cve/CVE-2026-149358/) | CAREL / boss Supervisors | CAREL boss Supervisors Use of Weak Credentials Vulnerability | Unknown |
-| 2026-12-29 | [CVE-2020-15175](https://getcybersimplified.com/cve/CVE-2020-15175/) | GLPI Project / Teclib / GLPI | Teclib GLPI Files or Directories Accessible to External Parties Vulnerability | Unknown |
-| 2026-12-28 | [CVE-2026-155261](https://getcybersimplified.com/cve/CVE-2026-155261/) | Rocket Software / Rocket Terminal Emulator | Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Fu… | Unknown |
+| 2026-12-30 | [CVE-2026-94182](https://getcybersimplified.com/cve/CVE-2026-94182/) | PaperCut / PaperCut NG/MF | PaperCut NG/MF Weak Authentication Vulnerability | Unknown |
+| 2026-12-30 | [CVE-2026-160619](https://getcybersimplified.com/cve/CVE-2026-160619/) | PaperCut / MF | PaperCut MF Deserialization of Untrusted Data Vulnerability | Unknown |
+| 2026-12-30 | [CVE-2026-160618](https://getcybersimplified.com/cve/CVE-2026-160618/) | PaperCut / NG/MF | PaperCut MF External Control of File Name or Path Vulnerability | Unknown |
+| 2026-12-30 | [CVE-2026-160616](https://getcybersimplified.com/cve/CVE-2026-160616/) | PaperCut / PaperCut NG/MF | PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability | Unknown |
+| 2026-12-30 | [CVE-2026-149566](https://getcybersimplified.com/cve/CVE-2026-149566/) | Broadcom / VMware vCenter | Broadcom VMware vCenter OS Command Injection Vulnerability | Unknown |
 
 **Latest CISA ICS / OT advisories:**
 
@@ -91,13 +91,13 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 336 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 133 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 363 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 292 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 292 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 352 ms |
 | [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 131 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 133 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 140 ms |
 
-**5/5** checked endpoints healthy - probed Dec 30, 2026 10:10 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Dec 31, 2026 6:26 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Dec 30, 2026 10:10 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Dec 31, 2026 6:26 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 843 ms) - checked Dec 30, 2026 10:10 PM PT
+Site reachable (HTTP 200, 466 ms) - checked Dec 31, 2026 6:26 AM PT
 
 #### Latest Congress and insider filings
 
