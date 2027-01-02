@@ -62,7 +62,7 @@ I work on IT and OT/ICS security, AI and agent security, and detection engineeri
 ## Live Cyber Simplified Dashboard
 
 <!-- CYBER-DASHBOARD:START -->
-_Last refreshed Jan 1, 2027 10:00 PM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
+_Last refreshed Jan 2, 2027 5:36 AM PT. Auto-updated every 6 hours by GitHub Actions from public Cyber Simplified data._
 
 #### Threat intel highlights
 
@@ -91,13 +91,13 @@ More: [CISA KEV catalog on Cyber Simplified](https://getcybersimplified.com/cve/
 <!-- PART:cyber-status:START -->
 | Service | Status | HTTP | Response |
 |---|---|---|---|
-| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 269 ms |
-| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 303 ms |
-| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 155 ms |
-| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 111 ms |
-| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 110 ms |
+| [Homepage](https://getcybersimplified.com/) | Operational | 200 | 220 ms |
+| [API health](https://getcybersimplified.com/api/health) | Operational | 200 | 245 ms |
+| [CISA KEV dataset](https://getcybersimplified.com/data/kev.json) | Operational | 200 | 135 ms |
+| [ICS advisories dataset](https://getcybersimplified.com/data/ics.json) | Operational | 200 | 108 ms |
+| [Hunting query catalog](https://getcybersimplified.com/data/feeds/hunt/meta.json) | Operational | 200 | 212 ms |
 
-**5/5** checked endpoints healthy - probed Jan 1, 2027 10:00 PM PT - [Platform status monitor](https://getcybersimplified.com/status/)
+**5/5** checked endpoints healthy - probed Jan 2, 2027 5:36 AM PT - [Platform status monitor](https://getcybersimplified.com/status/)
 <!-- PART:cyber-status:END -->
 
 #### Recent Cyber Simplified updates
@@ -119,9 +119,9 @@ Full history: [Cyber Simplified changelog](https://getcybersimplified.com/change
 ## Live Finance Simplified Dashboard
 
 <!-- FINANCE-DASHBOARD:START -->
-_Last refreshed Jan 1, 2027 10:00 PM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
+_Last refreshed Jan 2, 2027 5:36 AM PT. Auto-updated every 6 hours by GitHub Actions from public Finance Simplified data._
 
-Site reachable (HTTP 200, 462 ms) - checked Jan 1, 2027 10:00 PM PT
+Site reachable (HTTP 200, 471 ms) - checked Jan 2, 2027 5:36 AM PT
 
 #### Latest Congress and insider filings
 
@@ -130,11 +130,11 @@ Site reachable (HTTP 200, 462 ms) - checked Jan 1, 2027 10:00 PM PT
 
 | Published | Filing |
 |---|---|
-| 2026-12-28 | [David J. Taylor bought MPC](https://getfinancesimplified.com/congress/h20038113-1) |
-| 2026-12-23 | [Dwight Evans sold NVDA](https://getfinancesimplified.com/congress/h20038106-1) |
-| 2026-12-22 | [John Boozman bought HYBB](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-9) |
-| 2026-12-22 | [John Boozman bought GEM](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-8) |
-| 2026-12-22 | [John Boozman bought JMBS](https://getfinancesimplified.com/congress/sfaa857d3-c22a-44c7-ad42-79020a0f256c-7) |
+| 2026-12-31 | [Cleo Fields bought GOOG](https://getfinancesimplified.com/congress/h20036842-9) |
+| 2026-12-31 | [Cleo Fields bought GOOG](https://getfinancesimplified.com/congress/h20036842-8) |
+| 2026-12-31 | [Cleo Fields bought GOOG](https://getfinancesimplified.com/congress/h20036842-7) |
+| 2026-12-31 | [Cleo Fields bought GOOG](https://getfinancesimplified.com/congress/h20036842-6) |
+| 2026-12-31 | [Cleo Fields bought TSM](https://getfinancesimplified.com/congress/h20036842-50) |
 
 **Latest corporate insider open-market buys (SEC Form 4)**
 
